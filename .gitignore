@@ -1,0 +1,4 @@
+﻿__pycache__/
+*.pyc
+Backup/
+*.[0-9].toe
